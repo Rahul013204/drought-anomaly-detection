@@ -110,4 +110,4 @@ TO_EMAIL=recipient_email@gmail.com
 
 ---
 
-👩‍💻 Developed by **Neha Shree** 
+👩‍💻 Developed by **Neha Shree** and **Rahul Jogula**
